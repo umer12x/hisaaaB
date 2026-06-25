@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "662391977300",
+    "project_id": "hisab-8e07e",
+    "storage_bucket": "hisab-8e07e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:662391977300:android:318e1254c260b5f41a84c1",
+        "android_client_info": {
+          "package_name": "com.example.finalappup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRzoQXLt2vmtHrjkTH1ahHiL_Hq-SZS8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

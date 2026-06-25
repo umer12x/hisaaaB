@@ -1,0 +1,35 @@
+{
+    "rules": {
+        ".read": "auth != null",
+        ".write": "auth != null",
+        "users": {
+            ".read": "true",
+            ".write": "true"
+        },
+        "friend_collections": {
+            ".indexOn": [
+                "friendId",
+                "userId"
+            ]
+        },
+        "group_members": {
+            ".indexOn": [
+                "memberId",
+                "groupId"
+            ]
+        },
+        "expenses": {
+            ".indexOn": [
+                "groupId"
+            ]
+        },
+        "groups": {
+            ".read": "auth != null",
+            ".write": "auth != null"
+        },
+        "transactions": {
+            ".read": "auth != null",
+            ".write": "auth != null"
+        }
+    }
+}
